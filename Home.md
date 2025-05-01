@@ -4,6 +4,7 @@
     * [systemd](./systemd)
 * 基础网络
     * [基本概念](./net/page1)
+    * [MTU和重整](./net/mtu)
     * [systemd-networkd: 接口、桥](./net/page2)
     * [广域网 - PPPoE](./net/pppoe)
     * [IPv6](./net/ipv6)
